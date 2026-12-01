@@ -12,6 +12,8 @@ la repetición, en el navegador, con datos citados y un modelo que se audita a s
 > tríceps y bíceps según carga, inclinación del banco, ancho de agarre y fase de la
 > repetición — alimentado por EMG real y verificado por 8 checks automáticos.
 
+![La demo en vivo: brazo articulado del press banca con la activación muscular (pectoral, deltoides, tríceps y bíceps) y los 8 checks de evaluación](docs/capturas/demo.png)
+
 ---
 
 ## Para qué se ha construido
